@@ -1,1 +1,1 @@
-Welcome to the angular wiki!
+* For every lazy loaded module angular creates injector which is inherited from parent injector
