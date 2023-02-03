@@ -1,0 +1,1 @@
+Structural directives are directives which change the DOM layout by adding and removing DOM elements.
