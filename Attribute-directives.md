@@ -1,4 +1,5 @@
-```@Directive({
+```
+@Directive({
   selector: '[highlight]'
 })
 export class HighlightDirective {
@@ -19,4 +20,5 @@ export class HighlightDirective {
     this.el.nativeElement.style.backgroundColor = color;
   }
 
-}```
+}
+```
